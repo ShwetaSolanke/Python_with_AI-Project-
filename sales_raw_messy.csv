@@ -1,0 +1,10 @@
+ OrderID , CustomerName ,Product,Quantity,Price,OrderDate
+101, Alice , Laptop,one,800,01-08-2025
+102, Bob,Mobile ,2,500,02-08-2025
+103,Charlie , tablet,three,300,02-08-2025
+104, David,Laptop,2pcs,850,03-Aug-25
+ABC105,Eve, headphor,2,nine hundred,04-08-2025
+,Frank,Mobile ,one,550,05-08-2025
+106, Frank , mobile ,3,550,06-08-2025
+107,Grace , tablet ,,320,08-06-2025
+108, Helen, Laptop,2,900,07-08-2025
